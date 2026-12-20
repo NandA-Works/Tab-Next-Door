@@ -1,4 +1,4 @@
-﻿==============================================================================
+==============================================================================
                                 Tab Next Door
 ==============================================================================
 
@@ -18,8 +18,12 @@ the copyright and license notices are preserved.
 Keep new tabs right next to the one you're using.
 
 When you have many tabs open, a newly opened tab may land at the far end
-of the tab strip. Tab Next Door moves eligible new tabs next to your
-current one, reducing the need to scroll back through a crowded list.
+of the tab strip. Some tab-placement extensions move new tabs next to
+the current one but still leave the tab list scrolled to the far end.
+
+Tab Next Door addresses this problem by moving eligible new tabs next
+to the current one and attempting to restore the tab list's scroll
+position, reducing the need to scroll back through a crowded list.
 
   Vertical tabs   : directly below the current tab
   Horizontal tabs : directly to its right

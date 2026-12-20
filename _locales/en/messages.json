@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "Tab Next Door"
+  },
+  "extDescription": {
+    "message": "Keep newly opened tabs next to the current tab in vertical or horizontal layouts."
+  },
+  "menuTitle": {
+    "message": "Open in a tab next to this one"
+  },
+  "menuError": {
+    "message": "Could not create the context menu."
+  },
+  "openError": {
+    "message": "Could not open the link in a new tab."
+  }
+}

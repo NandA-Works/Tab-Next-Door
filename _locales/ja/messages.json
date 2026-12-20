@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "すぐ下のタブ - Tab Next Door"
+  },
+  "extDescription": {
+    "message": "縦タブでも横タブでも、新しいタブを今見ているタブのすぐとなりに配置します。"
+  },
+  "menuTitle": {
+    "message": "すぐ下のタブで開く"
+  },
+  "menuError": {
+    "message": "メニューを作成できませんでした。"
+  },
+  "openError": {
+    "message": "リンクを新しいタブに開けませんでした。"
+  }
+}

@@ -5,10 +5,12 @@
 Name                 : Tab Next Door
 Version              : 0.3.0
 Developer            : NandA
-Type                 : Free browser extension
+Type                 : Freeware / Open-source software
 Browsers             : Google Chrome / Microsoft Edge
 Tested environment   : Windows11 (Chrome / Edge)
 License              : MIT License
+Free for both personal and commercial use.
+No license key, payment, or registration required.
 Redistribution, modification and commercial use: permitted, provided
 the copyright and license notices are preserved.
 
